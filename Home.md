@@ -10,7 +10,7 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 - 🌱 [[Day 4]] - Monday, June 2
 - 🌱 [[Day 5]] - Tuesday, June 3
 
-💻 - intro to command line
+💻 - intro to command line  
 🌱 - intro to RNASeq
 
 ### Before the workshop begins, please check out:
