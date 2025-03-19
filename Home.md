@@ -4,13 +4,14 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 
 ### Agenda
 
-- 😄 [[Day 1]] - Wednesday, June 5
-- 🥶 [[Day 2]] - Thursday, June 6
-- 🥶 [[Day 3]] - Friday, June 7
-- 🥶 [[Day 4]] - Monday, June 10
-- 🥶 [[Day 5]] - Tuesday, June 11
+- 💻 [[Day 1]] - Wednesday, May 28
+- 💻 [[Day 2]] - Thursday, May 29
+- 🌱 [[Day 3]] - Friday, May 30
+- 🌱 [[Day 4]] - Monday, June 2
+- 🌱 [[Day 5]] - Tuesday, June 3
 
-🥶 NOTICE: steam outage from June 6 - 11 (bring a sweater!)
+💻 - intro to command line
+🌱 - intro to RNASeq
 
 ### Before the workshop begins, please check out:
 
