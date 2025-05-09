@@ -23,11 +23,11 @@ module load star/2.7.6a
 ```
 mkdir 03_mapping_star
 cd 03_mapping_star
-ln -s /lustre/isaac/proj/UTK0298/data/raw/*fastq.gz .
+ln -s /lustre/isaac/proj/UTK0386/data/raw/*fastq.gz .
 
 mkdir Star_index
 cd Star_index
-ln -s /lustre/isaac/proj/UTK0298/data/reference/* .
+ln -s /lustre/isaac/proj/UTK0386/data/reference/* .
 cd ..
 ```
 
@@ -121,7 +121,7 @@ So far, we've been relying on an interactive version of the server using `salloc
 ```
 #!/bin/bash
 #SBATCH -J starloop
-#SBATCH --account isaac-utk0298
+#SBATCH --account isaac-UTK0386
 #SBATCH --partition=campus
 #SBATCH --qos=campus
 #SBATCH --time 0-05:00:00
