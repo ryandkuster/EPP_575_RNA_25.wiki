@@ -14,7 +14,7 @@
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |                           |                                    |              |
 |10:30   |                           |                                    |              |
-|10:40   |                           |Lab 06: set up RStudio and packages |Meher         |
+|10:40   |                           |Lab 06: set up RStudio and packages |______         |
 |10:50   |                           |                                    |              |
 |11:00   |                           |[[Lab 06: DESeq2]]              |              |
 |11:10   |                           |                                    |              |
