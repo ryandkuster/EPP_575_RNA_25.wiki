@@ -1,5 +1,5 @@
 ## If you've never used UT computing resources before
-You'll need to first [create a Linux account through OIT](https://setuplinux.utk.edu/).
+You'll need to first [create a Linux account through OIT](https://portal.acf.tennessee.edu/user_requests/new_user/welcome/).
 
 
 ## Get a shell on your laptop
