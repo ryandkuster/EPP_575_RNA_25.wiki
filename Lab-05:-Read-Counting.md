@@ -16,7 +16,7 @@ Go ahead and request resources:
 ```
 #!/bin/bash
 
-salloc --account isaac-utk0298 \
+salloc --account isaac-UTK0386 \
        --partition=short \
        --qos=short \
        --nodes=1 \
@@ -36,14 +36,14 @@ cd 05_count
 
 ### 2. Link the bam files from the previous STAR mapping results along with the gff file.
 ```
-ln -s /lustre/isaac/proj/UTK0298/completed/03_mapping_star/*bam .
-ln -s /lustre/isaac/proj/UTK0298/data/reference/genomic_modified.gff .
+ln -s /lustre/isaac/proj/UTK0386/completed/03_mapping_star/*bam .
+ln -s /lustre/isaac/proj/UTK0386/data/reference/genomic_modified.gff .
 ```
 
 ### 3. Load and run featureCounts
 ```
 module load anaconda3/2023.09
-conda activate /lustre/isaac/proj/UTK0298/conda/featurecounts
+conda activate /lustre/isaac/proj/UTK0386/conda/featurecounts
 ```
 
 ```
@@ -131,7 +131,7 @@ HTSeq allows for highly customizable count approaches for many data types. Depen
 
 ```
 module load anaconda3/2023.09
-conda activate /lustre/isaac/proj/UTK0298/conda/htseq
+conda activate /lustre/isaac/proj/UTK0386/conda/htseq
 ```
 
 Make sure htseq-count is functional
