@@ -6,12 +6,12 @@ ssh <your_username>@login.isaac.utk.edu
 
 ## Check the raw data
 
-All raw data will be located in `/lustre/isaac/proj/UTK0298/data/raw`.
+All raw data will be located in `/lustre/isaac/proj/UTK0386/data/raw`.
 
 To confirm, run:
 
 ```
-ls /lustre/isaac/proj/UTK0298/data/raw
+ls /lustre/isaac/proj/UTK0386/data/raw
 ```
 
 ❓ You should see a metadata.txt file and 12 gzipped fastq files. Does that mean we have 12 samples?
@@ -27,7 +27,7 @@ ls /lustre/isaac/proj/UTK0298/data/raw
 You can also see our reference files from NCBI.
 
 ```
-ls -lh /lustre/isaac/proj/UTK0298/data/reference
+ls -lh /lustre/isaac/proj/UTK0386/data/reference
 ```
 
 Of note are the following files:
@@ -40,7 +40,7 @@ Of note are the following files:
 ## Set up analysis directory
 
 ```
-cd /lustre/isaac/proj/UTK0298/analysis
+cd /lustre/isaac/proj/UTK0386/analysis
 ```
 
 ```
@@ -56,7 +56,7 @@ Now create a shell script called `salloc.sh` with the following content:
 ```
 #!/bin/bash
 
-salloc --account isaac-utk0298 \
+salloc --account isaac-UTK0386 \
        --partition=short \
        --qos=short \
        --nodes=1 \
