@@ -6,8 +6,7 @@ You'll need to first [create a Linux account through OIT](https://portal.acf.ten
 * If you have an Apple
   * You have a [built in terminal called Terminal](https://support.apple.com/guide/terminal/welcome/mac)
 * If you have Windows 10
-  * You have a [built in terminal called Powershell](https://docs.microsoft.com/en-us/powershell/scripting/windows-powershell/starting-windows-powershell?view=powershell-7)
-* Some other version of windows or Powershell not working? 
-  * [[Using PowerShell for the first time]]
   * Try [mobaxterm](https://mobaxterm.mobatek.net/)
   * If mobaxterm gives you issues, try the [portable version instructions](https://www.geeksforgeeks.org/how-to-install-mobaxterm-portable-edition-on-windows/).
+* If you just want a shell that works
+  * Use the Open OnDemand shell via the [OIT HPSC page](https://oit.utk.edu/hpsc/).
