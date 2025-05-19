@@ -12,7 +12,7 @@ It's jumping ahead a bit to some later commands, but don't worry, we'll be going
 
 You can get to your home directory by typing any of the following:
 
-```
+```bash
 cd
 cd ~
 cd $HOME
@@ -20,7 +20,9 @@ cd $HOME
 
 ...then download and unzip the dataset we'll be using for this workshop:
 
-```
+```bash
+mkdir command_line_practice
+cd command_line_practice
 wget https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip
 unzip shell-lesson-data.zip
 git clone https://github.com/ryandkuster/EPP_575_RNA_25.git
