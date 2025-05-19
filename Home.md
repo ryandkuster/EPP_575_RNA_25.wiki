@@ -24,6 +24,12 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 /lustre/isaac/proj/UTK0386
 ```
 
+Create a variable called `RNA25' that points to your working directory for the labs:
+```bash
+echo 'export RNA25=/lustre/isaac24/proj/UTK0386/analysis/${USER}' >> ~/.bashrc
+source ~/.bashrc
+```
+
 ### The data used for the RNA-Seq analyses
 
 [CPK28-NLP7 module integrates cold-induced Ca2+ signal and transcriptional reprogramming in Arabidopsis](https://www.science.org/doi/full/10.1126/sciadv.abn7901)
