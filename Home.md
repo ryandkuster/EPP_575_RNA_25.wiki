@@ -24,10 +24,12 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 /lustre/isaac/proj/UTK0386
 ```
 
-Create a variable called `RNA25' that points to your working directory for the labs:
+Create a variable called `RNA' that points to your working directory for the labs:
 ```bash
-echo 'export RNA25=/lustre/isaac24/proj/UTK0386/analysis/${USER}' >> ~/.bashrc
+echo 'export RNA=/lustre/isaac24/proj/UTK0386/analysis/${USER}' >> ~/.bashrc
 source ~/.bashrc
+mkdir -p $RNA
+cd $RNA
 ```
 
 ### The data used for the RNA-Seq analyses
