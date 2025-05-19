@@ -23,6 +23,6 @@ cd $HOME
 ```
 wget https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip
 unzip shell-lesson-data.zip
-git clone https://github.com/ryandkuster/EPP_575_RNA.git
+git clone https://github.com/ryandkuster/EPP_575_RNA_25.git
 ```
 
