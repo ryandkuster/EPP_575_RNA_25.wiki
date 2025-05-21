@@ -14,10 +14,10 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
 
 BiocManager::install("AnnotationForge")
 BiocManager::install("apeglm")
-BiocManager::install(AT_DB, character.only = TRUE)
+BiocManager::install("AT_DB", character.only = TRUE)
 BiocManager::install("clusterProfiler")
 BiocManager::install("DESeq2")
-BiocManager::install('EnhancedVolcano')
+BiocManager::install("EnhancedVolcano")
 BiocManager::install("enrichplot")
 BiocManager::install("GenomicFeatures")
 BiocManager::install("GO.db")
@@ -26,7 +26,7 @@ BiocManager::install("tximport")
 
 install.packages("ggpubr")
 install.packages("pheatmap")
-install('RSQLite')
+install.packages("RSQLite")
 install.packages("tidyverse")
 ```
 
