@@ -12,18 +12,41 @@ https://posit.co/downloads/
 if (!requireNamespace("BiocManager", quietly = TRUE))
   install.packages("BiocManager")
 
-BiocManager::install("DESeq2")
-BiocManager::install("tximport")
-BiocManager::install("GenomicFeatures")
+BiocManager::install("AnnotationForge")
+BiocManager::install("apeglm")
+BiocManager::install(AT_DB, character.only = TRUE)
 BiocManager::install("clusterProfiler")
-BiocManager::install("pathview")
+BiocManager::install("DESeq2")
+BiocManager::install('EnhancedVolcano')
 BiocManager::install("enrichplot")
+BiocManager::install("GenomicFeatures")
+BiocManager::install("GO.db")
+BiocManager::install("pathview")
+BiocManager::install("tximport")
 
-install.packages("tidyverse")
+install.packages("ggpubr")
 install.packages("pheatmap")
+install('RSQLite')
+install.packages("tidyverse")
 ```
+
 
 It is recommended to check that these installs work by attempting to load each package using library(), for example:
 ```
+library(AnnotationForge)
+library(apeglm)
+library(AT_DB, character.only = TRUE)
+library(clusterProfiler)
 library(DESeq2)
+library(EnhancedVolcano)
+library(enrichplot)
+library(GenomicFeatures)
+library(GO.db)
+library(pathview)
+library(tximport)
+
+library(ggpubr)
+library(pheatmap)
+library(RSQLite)
+library(tidyverse)
 ```
