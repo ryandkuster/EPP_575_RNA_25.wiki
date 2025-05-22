@@ -10,7 +10,7 @@
 
 When multiplied by the number of students in the workshop, these files are big, and unnecessarily copying each file will use up too much storage space for our system. Rather than copying files to your directory, create a symbolic link.
 
-Navigate back to `/lustre/isaac/proj/UTK0386/analysis/<your_username>`.
+Navigate back to `/lustre/isaac24/proj/UTK0386/analysis/<your_username>`.
 
 Within this directory, create a sub-directory to hold the first step of our analysis:
 
@@ -24,7 +24,7 @@ cd 02_fastqc
 Now, run the command:
 
 ```
-ln -s /lustre/isaac/proj/UTK0386/data/raw/*fastq.gz .
+ln -s /lustre/isaac24/proj/UTK0386/data/raw/*fastq.gz .
 ```
 
 This creates a symbolic link to the fastq files; rather than creating a hard duplicate, this command creates a different type of file that points to the original file. Use `ls -lh` to see your current directory contents.
@@ -49,7 +49,7 @@ fastqc -o fastqc_output -t 2 Col_0h_rep1_1.fastq.gz Col_0h_rep1_2.fastq.gz
 This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command from your own device, copy this file to your personal computer to open the HTML file for viewing. (Hint: you may need to use `pwd` to find the path to your file)
 
 ```
-scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0386/analysis/<your_username>/02_fastqc/fastqc_output/*html .
+scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/analysis/<your_username>/02_fastqc/fastqc_output/*html .
 ```
 ⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
 
@@ -63,7 +63,7 @@ Once you have both FastQC html files, we can run MultiQC to aggregate our result
 
 ```
 module load anaconda3/2023.09
-conda activate /lustre/isaac/proj/UTK0386/conda/multiqc
+conda activate /lustre/isaac24/proj/UTK0386/conda/multiqc
 ```
 
 In the same directory you ran FastQC, run the following command:
