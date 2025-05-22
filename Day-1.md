@@ -30,3 +30,4 @@ Send the following to rkuster@utk.edu by the end of the day. Please answer all p
 2. Provide the command that would achieve the above.
 3. If you run `sort` on the file `GCA_000001735.2_subset.fna`, do the header lines end up at the beginning or the end of the file?
 4. Based on the file suffices ".fastq", ".fna", and ".gff3", what kind of information do you expect to find in these files?
+5. What is the most useful thing you learned today?
