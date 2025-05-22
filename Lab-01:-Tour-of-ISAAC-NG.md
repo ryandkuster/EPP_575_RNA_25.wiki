@@ -1,5 +1,13 @@
 # Lab 01: Tour of ISAAC-NG
 
+For the easiest and most consistent shell behavior for this workshop, we'll be using Open OnDemand to start up a browser-based terminal.
+
+
+
+Go to https://oit.utk.edu/hpsc/ and click the `Open OnDemand` button on the left side of the page.
+
+<img width="287" alt="Screenshot 2025-05-22 at 12 24 02 PM" src="https://github.com/user-attachments/assets/3fd6d1b8-3eb0-48b1-a9a8-4b9df9bf2287" />
+
 ```
 ssh <your_username>@login.isaac.utk.edu
 ```
