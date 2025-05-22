@@ -71,6 +71,10 @@ mkdir 01_tour
 cd 01_tour
 ```
 
+## Run an interactive session
+
+It is bad practice to run anything CPU or memory intensive on the login node, so always check your prompt! We can actually use the SLURM scheduler command `srun` to request resources, which lets us have an interactive experience instead of sending jobs to the background.
+
 There is a script called `srun.sh` located at `/lustre/isaac24/proj/UTK0386/src/scripts/srun.sh` with the following content:
 ```
 #!/usr/bin/env bash
