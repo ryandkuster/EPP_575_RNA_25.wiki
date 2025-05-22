@@ -6,13 +6,13 @@ https://igv.org/app/
 
 
 ```
-scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0386/completed/04_igv .
+scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
 ```
 
 if this creates a port error, try:
 
 ```
-scp -r <your_username>@login.isaac.utk.edu:/lustre/isaac/proj/UTK0386/completed/04_igv .
+scp -r <your_username>@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
 ```
 
 # Step 1: Index BAM files
@@ -25,8 +25,8 @@ A BAM Index file, or BAI for short, is an external table of contents for its res
 mkdir 04_igv
 cd 04_igv
 ln -s ../03_mapping_star/Col_*h_rep1.Aligned.sortedByCoord.out.bam .
-ln /lustre/isaac/proj/UTK0386/data/reference/GCA_000001735.2_TAIR10.1_genomic.fna .
-ln /lustre/isaac/proj/UTK0386/data/reference/genomic_modified.gff .
+ln /lustre/isaac24/proj/UTK0386/data/reference/GCA_000001735.2_TAIR10.1_genomic.fna .
+ln /lustre/isaac24/proj/UTK0386/data/reference/genomic_modified.gff .
 ```
 
 
@@ -58,7 +58,7 @@ cd ~/Downloads
 Once you are within your Downloads folder, run the following commands:
 
 ```
-scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0386/analysis/<your_username>/04_igv .
+scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/analysis/<your_username>/04_igv .
 ```
 ⚠️ note that here we're using one of the `data transfer nodes` (dtn1) to transfer our files. This is required for scp copying data to and from ISAAC-NG.
 
