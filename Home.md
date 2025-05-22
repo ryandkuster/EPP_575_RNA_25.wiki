@@ -21,7 +21,7 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 
 ### The directory we are using on ISAAC-NG:
 ```
-/lustre/isaac/proj/UTK0386
+/lustre/isaac24/proj/UTK0386
 ```
 
 Create a variable called `RNA' that points to your working directory for the labs:
