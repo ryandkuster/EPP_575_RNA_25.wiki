@@ -94,5 +94,11 @@ multiqc ./fastqc_output
 
 What is the importance of the `.` in this command?
 
-Once it has finished running, you will have a file in your `01_fastqc` directory named `multiqc_report.html`. This is the default file name of every run of MultiQC. If time permits, `scp` the multiqc report to your desktop and open it up.
+Once it has finished running, you will have a file in your `01_fastqc` directory named `multiqc_report.html`. This is the default file name of every run of MultiQC. If time permits, download it with Open OnDemand or `scp` the multiqc report to your desktop and open it up.
+
+To deactivate the multiqc conda environment, use:
+
+```bash
+conda deactivate
+```
 
