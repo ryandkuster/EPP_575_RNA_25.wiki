@@ -1,8 +1,9 @@
 ## If you've never used UT computing resources before
-You'll need to first [create a Linux account through OIT](https://portal.acf.tennessee.edu/user_requests/new_user/welcome/).
+You'll need to first [request an ISAAC-NG account through HPSC](https://portal.acf.utk.edu/accounts/request/).
 
-## Get a shell via your browser
+## Get a shell via your browser (highly recommended)
 * Use the Open OnDemand shell via the [OIT HPSC page](https://oit.utk.edu/hpsc/)
+
 ## Get a shell on your laptop
 * If you have an Apple
   * You have a [built in terminal called Terminal](https://support.apple.com/guide/terminal/welcome/mac)
