@@ -17,7 +17,9 @@
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_25/wiki/02-Navigating-Files-and-Directories">02 - Navigating Files and Directories</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_25/wiki/03-Working-with-Files-and-Directories">03 - Working with Files and Directories</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_25/wiki/04-Pipes-and-Filters">04 - Pipes and Filters</a></li>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA_25/wiki/05-Loops">05 - Loops</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_25/wiki/06-Shell-Scripts">06 - Shell Scripts</a></li>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA_25/wiki/07-Finding-Things">07 - Finding Things</a></li>
   </ul>
 </details>
 <details>
