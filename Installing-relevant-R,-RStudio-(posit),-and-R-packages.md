@@ -35,7 +35,7 @@ It is recommended to check that these installs work by attempting to load each p
 ```
 library(AnnotationForge)
 library(apeglm)
-library(org.At.tair.db, character.only = TRUE)
+library("org.At.tair.db", character.only = TRUE)
 library(clusterProfiler)
 library(DESeq2)
 library(EnhancedVolcano)
