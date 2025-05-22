@@ -68,6 +68,7 @@ mkdir -p $RNA
 cd $RNA
 
 mkdir 01_tour
+cd 01_tour
 ```
 
 There is a script called `srun.sh` located at `/lustre/isaac24/proj/UTK0386/src/scripts/srun.sh` with the following content:
