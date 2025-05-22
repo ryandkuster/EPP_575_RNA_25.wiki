@@ -49,7 +49,7 @@ This creates an HTML file that is unable to be viewed on Terminal. Using the `sc
 
 ## Viewing server files
 
-There are two common ways we can access files, Open OnDemand and scp. For now we'll use Open OnDemand. Once again navigate to ___ and click on `Files`, then `Home Directory`.
+There are two common ways we can access files, Open OnDemand and scp. For now we'll use Open OnDemand. Once again navigate to [Open OnDemand](https://login2.isaac.utk.edu/pun/sys/dashboard) and click on `Files`, then `Home Directory`.
 
 <img width="798" alt="Screenshot 2025-05-22 at 1 20 24 PM" src="https://github.com/user-attachments/assets/8ee52e84-cff2-4c66-9870-8a50712c63eb" />
 
