@@ -75,7 +75,7 @@ We have performed quality assessment on a pair of read files for sample Col_0h_r
 Once you have both FastQC html files, we can run MultiQC to aggregate our results. Load it with the following commands:
 
 ```
-module load anaconda3/2023.09
+module load anaconda3/2024.06
 conda activate /lustre/isaac24/proj/UTK0386/conda/multiqc
 ```
 
