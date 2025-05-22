@@ -67,9 +67,10 @@ srun --account acf-utk0011 \
 > _This command requests 10 CPUs and 10G ram on the short partition for 3 hours_
 
 
-To run the script:
+To run the script from within your 01_tour directory:
 ```
-bash /lustre/isaac24/proj/UTK0386/src/scripts/srun.sh
+cp /lustre/isaac24/proj/UTK0386/src/scripts/srun.sh .
+bash srun.sh
 ```
 
 After a few moments you should have access to an interactive node.
