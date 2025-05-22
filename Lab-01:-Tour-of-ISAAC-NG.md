@@ -39,53 +39,40 @@ Of note are the following files:
 
 ## Set up analysis directory
 
-```
-cd /lustre/isaac/proj/UTK0386/analysis
-```
-
-```
-mkdir <your_username>
-cd <your_username>
+```bash
+echo 'export RNA=/lustre/isaac24/proj/UTK0386/analysis/${USER}' >> ~/.bashrc
+source ~/.bashrc
+mkdir -p $RNA
+cd $RNA
 ```
 
 ```
 mkdir 01_tour
 ```
 
-Now create a shell script called `salloc.sh` with the following content:
+There is a script called `srun.sh` located at `/lustre/isaac24/proj/UTK0386/src/scripts/srun.sh` with the following content:
 ```
-#!/bin/bash
+#!/usr/bin/env bash
 
-salloc --account isaac-UTK0386 \
-       --partition=short \
-       --qos=short \
-       --nodes=1 \
-       --ntasks=4 \
-       --mem=5G \
-       --time=0-02:30:00
+srun --account acf-utk0011 \
+     --partition=short \
+     --qos=short \
+     --nodes=1 \
+     --cpus-per-task=10 \
+     --mem=10G \
+     --time=0-3:00:00 \
+     --pty /bin/bash
 ```
+> [!NOTE]
+> _This command requests 10 CPUs and 10G ram on the short partition for 3 hours_
 
-Save it, then run the bash script:
-```
-bash request_salloc.sh
-```
 
-Standard out will display output in the following form:
+To run the script:
 ```
-salloc: Pending job allocation 1562131
-salloc: job <number> queued and waiting for resources
-salloc: job <number> has been allocated resources
-salloc: Granted job allocation <number>
-salloc: Waiting for resource configuration
-salloc: Nodes <nodeid> are ready for job
+bash /lustre/isaac24/proj/UTK0386/src/scripts/srun.sh
 ```
 
-Congratulations, your node is now ready for an interactive session!
-
-To interact with your node:
-```
-ssh <nodeid>
-```
+After a few moments you should have access to an interactive node.
 
 Your shell prompt should no longer read `login1` or `login2`, and should now show your node name. You are also automatically in your home directory, so be sure to change to where you'd like to be.
 
