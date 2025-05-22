@@ -15,12 +15,13 @@ Aligning reads with STAR is a two-step process:
 ## **Running STAR**
 ### 1. Make folder to store index files 
 
-load conda module, then activate star environment
+Load STAR module:
 ```
 module load star/2.7.6a
 ```
 
 ```
+cd $RNA
 mkdir 03_mapping_star
 cd 03_mapping_star
 ln -s /lustre/isaac/proj/UTK0386/data/raw/*fastq.gz .
