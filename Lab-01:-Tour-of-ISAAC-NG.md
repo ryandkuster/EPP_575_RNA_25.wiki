@@ -8,6 +8,14 @@ Go to https://oit.utk.edu/hpsc/ and click the `Open OnDemand` button on the left
 
 <img width="287" alt="Screenshot 2025-05-22 at 12 24 02 PM" src="https://github.com/user-attachments/assets/3fd6d1b8-3eb0-48b1-a9a8-4b9df9bf2287" />
 
+Then click on the `Clusters` drop-down button and select `>_ISAAC Shell Access`.
+
+<img width="811" alt="Screenshot 2025-05-22 at 12 28 00 PM" src="https://github.com/user-attachments/assets/f1cdd66e-ed4b-4965-95f2-86181d5f4e15" />
+
+After a few moments, you'll be logged in to the `login node`, which should appear as your command prompt:
+
+<img width="180" alt="Screenshot 2025-05-22 at 12 30 03 PM" src="https://github.com/user-attachments/assets/07a7d47e-082f-409d-83af-e54e13740bd3" />
+
 ```
 ssh <your_username>@login.isaac.utk.edu
 ```
