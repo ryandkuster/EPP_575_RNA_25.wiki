@@ -16,18 +16,24 @@ After a few moments, you'll be logged in to the `login node`, which should appea
 
 <img width="180" alt="Screenshot 2025-05-22 at 12 30 03 PM" src="https://github.com/user-attachments/assets/07a7d47e-082f-409d-83af-e54e13740bd3" />
 
+<details>
+  <summary>To log in via ssh</summary>
+  
 ```
 ssh <your_username>@login.isaac.utk.edu
 ```
 
+</details>
+
+
 ## Check the raw data
 
-All raw data will be located in `/lustre/isaac/proj/UTK0386/data/raw`.
+All raw data will be located in `/lustre/isaac24/proj/UTK0386/data/raw`.
 
 To confirm, run:
 
 ```
-ls /lustre/isaac/proj/UTK0386/data/raw
+ls /lustre/isaac24/proj/UTK0386/data/raw
 ```
 
 ❓ You should see a metadata.txt file and 12 gzipped fastq files. Does that mean we have 12 samples?
@@ -43,7 +49,7 @@ ls /lustre/isaac/proj/UTK0386/data/raw
 You can also see our reference files from NCBI.
 
 ```
-ls -lh /lustre/isaac/proj/UTK0386/data/reference
+ls -lh /lustre/isaac24/proj/UTK0386/data/reference
 ```
 
 Of note are the following files:
