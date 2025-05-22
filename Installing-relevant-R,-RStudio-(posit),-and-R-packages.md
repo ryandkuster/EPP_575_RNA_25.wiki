@@ -14,7 +14,7 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
 
 BiocManager::install("AnnotationForge")
 BiocManager::install("apeglm")
-BiocManager::install("AT_DB", character.only = TRUE)
+BiocManager::install("org.At.tair.db", character.only = TRUE)
 BiocManager::install("clusterProfiler")
 BiocManager::install("DESeq2")
 BiocManager::install("EnhancedVolcano")
@@ -35,7 +35,7 @@ It is recommended to check that these installs work by attempting to load each p
 ```
 library(AnnotationForge)
 library(apeglm)
-library(AT_DB, character.only = TRUE)
+library(org.At.tair.db, character.only = TRUE)
 library(clusterProfiler)
 library(DESeq2)
 library(EnhancedVolcano)
