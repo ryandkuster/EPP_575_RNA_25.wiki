@@ -20,7 +20,6 @@ mkdir 02_fastqc
 cd 02_fastqc
 ```
 
-
 Now, run the command:
 
 ```
@@ -48,10 +47,17 @@ fastqc -o fastqc_output -t 2 Col_0h_rep1_1.fastq.gz Col_0h_rep1_2.fastq.gz
 
 This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command from your own device, copy this file to your personal computer to open the HTML file for viewing. (Hint: you may need to use `pwd` to find the path to your file)
 
+## Viewing server files
+
+There are two common ways we can access files, Open OnDemand and scp. For now we'll use Open OnDemand. Once again navigate to ___ and click on `Files`, then `Home Directory`.
+
+<img width="798" alt="Screenshot 2025-05-22 at 1 20 24 PM" src="https://github.com/user-attachments/assets/8ee52e84-cff2-4c66-9870-8a50712c63eb" />
+
 ```
 scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/analysis/<your_username>/02_fastqc/fastqc_output/*html .
 ```
 ⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
+
 
 ## Challenge
 
