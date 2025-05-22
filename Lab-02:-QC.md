@@ -53,10 +53,17 @@ There are two common ways we can access files, Open OnDemand and scp. For now we
 
 <img width="798" alt="Screenshot 2025-05-22 at 1 20 24 PM" src="https://github.com/user-attachments/assets/8ee52e84-cff2-4c66-9870-8a50712c63eb" />
 
+
+<details>
+  <summary>Copy files using scp</summary>
+  
 ```
 scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/analysis/<your_username>/02_fastqc/fastqc_output/*html .
 ```
 ⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
+
+</details>
+
 
 
 ## Challenge
