@@ -57,6 +57,10 @@ Now you can navigate to the directory where you have the fastqc output (use `pwd
 
 <img width="624" alt="Screenshot 2025-05-22 at 1 46 31 PM" src="https://github.com/user-attachments/assets/1a4f5268-f5ed-495d-a918-b9249abd12c4" />
 
+Now download the file to your computer:
+
+<img width="764" alt="Screenshot 2025-05-22 at 1 49 19 PM" src="https://github.com/user-attachments/assets/e1c12a27-c28d-42d1-b9e5-a232a5e8293f" />
+
 <details>
   <summary>Copy files using scp</summary>
   
