@@ -24,6 +24,9 @@
 
 ## Day 1 Assignment:
 
-Send the following to rkuster@utk.edu by the end of the day.
+Send the following to rkuster@utk.edu by the end of the day. Please answer all parts of the questions and keep in the same order as written below.
 
-From the `EPP_575_RNA_25/data/practice_data` directory, get the length (number of lines) for each of the subset files. Write this output to a file called subset_lengths.txt. Simply provide the command that would achieve this.
+1. From the `EPP_575_RNA_25/data/practice_data` directory, get the length (number of lines) for each of the files with `_subset` in the name. Write this output to a file called subset_lengths.txt.
+2. Provide the command that would achieve the above.
+3. If you run `sort` on the file `GCA_000001735.2_subset.fna`, do the header lines end up at the beginning or the end of the file?
+4. Based on the file suffices ".fastq", ".fna", and ".gff3", what kind of information do you expect to find in these files?
