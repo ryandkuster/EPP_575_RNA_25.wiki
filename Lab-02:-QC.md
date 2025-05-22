@@ -53,6 +53,9 @@ There are two common ways we can access files, Open OnDemand and scp. For now we
 
 <img width="798" alt="Screenshot 2025-05-22 at 1 20 24 PM" src="https://github.com/user-attachments/assets/8ee52e84-cff2-4c66-9870-8a50712c63eb" />
 
+Now you can navigate to the directory where you have the fastqc output (use `pwd` to see where you are). You can click on `Change Directory` and enter this path.
+
+<img width="624" alt="Screenshot 2025-05-22 at 1 46 31 PM" src="https://github.com/user-attachments/assets/1a4f5268-f5ed-495d-a918-b9249abd12c4" />
 
 <details>
   <summary>Copy files using scp</summary>
