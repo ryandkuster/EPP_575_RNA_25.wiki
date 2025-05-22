@@ -103,3 +103,35 @@ After a few moments you should have access to an interactive node.
 Your shell prompt should no longer read `login1` or `login2`, and should now show your node name. You are also automatically in your home directory, so be sure to change to where you'd like to be.
 
 To leave the shell, simply type the command `exit` and hit enter.
+
+## See available tools on ISAAC-NG using module
+
+ISAAC-NG comes with many pre-compiled, installed software you can run right away. To see a list of the software, run the following command:
+
+```bash
+module avail
+```
+
+If you want to see if a specific tool is available, try:
+
+```bash
+module avail star
+```
+
+...and it will search for the tool name.
+
+Note that sometimes tools will have multiple versions. ALWAYS check which version you are using and look at the software github or development page to see if you're using the latest version.
+
+For example:
+```bash
+module avail samtools
+```
+
+yields:
+
+```
+----------------------------------------------- /sw/isaac/modulefiles ------------------------------------------------
+samtools/1.14  samtools/1.16.1-gcc 
+```
+> [!NOTE]
+> _These are not up to date_
