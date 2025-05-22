@@ -15,6 +15,7 @@ Navigate back to `/lustre/isaac/proj/UTK0386/analysis/<your_username>`.
 Within this directory, create a sub-directory to hold the first step of our analysis:
 
 ```
+cd $RNA
 mkdir 02_fastqc
 cd 02_fastqc
 ```
