@@ -31,7 +31,7 @@ This creates a symbolic link to the fastq files; rather than creating a hard dup
 
 ## FastQC
 
-FastQC is can be loaded using the `module` command on ISAAC-NG with the following command:
+FastQC can be loaded using the `module` command on ISAAC-NG with the following command:
 
 ``` 
 module load fastqc/0.11.9
