@@ -24,11 +24,11 @@ module load star/2.7.6a
 cd $RNA
 mkdir 03_mapping_star
 cd 03_mapping_star
-ln -s /lustre/isaac/proj/UTK0386/data/raw/*fastq.gz .
+ln -s /lustre/isaac24/proj/UTK0386/data/raw/*fastq.gz .
 
 mkdir Star_index
 cd Star_index
-ln -s /lustre/isaac/proj/UTK0386/data/reference/* .
+ln -s /lustre/isaac24/proj/UTK0386/data/reference/* .
 cd ..
 ```
 
