@@ -1,6 +1,6 @@
 ## Agenda
 
-[Syllabus](https://github.com/ryandkuster/EPP_575_25_RNA/blob/main/docs/EPP_575_RNA_25_Syllabus.pdf)
+[Syllabus](https://github.com/ryandkuster/EPP_575_RNA_25/blob/main/docs/EPP_575_RNA_25_Syllabus.pdf)
 
 [Day 1 recording]()  
 
