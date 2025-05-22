@@ -120,6 +120,15 @@ module avail star
 
 ...and it will search for the tool name.
 
+Try loading star, checking the version, then unloading star using the following:
+
+```bash
+module load star/2.7.6a
+star --version
+module unload star/2.7.6a
+```
+
+
 Note that sometimes tools will have multiple versions. ALWAYS check which version you are using and look at the software github or development page to see if you're using the latest version.
 
 For example:
