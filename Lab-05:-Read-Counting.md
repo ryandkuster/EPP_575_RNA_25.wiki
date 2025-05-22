@@ -130,7 +130,7 @@ HTSeq allows for highly customizable count approaches for many data types. Depen
 ### Load HTSeq using conda
 
 ```
-module load anaconda3/2023.09
+module load anaconda3/2024.06
 conda activate /lustre/isaac24/proj/UTK0386/conda/htseq
 ```
 
