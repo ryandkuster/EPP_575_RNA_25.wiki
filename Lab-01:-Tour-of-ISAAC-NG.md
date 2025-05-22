@@ -124,7 +124,7 @@ Try loading star, checking the version, then unloading star using the following:
 
 ```bash
 module load star/2.7.6a
-star --version
+STAR --version
 module unload star/2.7.6a
 ```
 
