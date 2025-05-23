@@ -37,6 +37,9 @@ samtools index Col_3h_rep1_CP002687.1.bam
 samtools faidx GCA_000001735.2_TAIR10.1_genomic.fna
 ```
 
+> [!NOTE]
+> _In order to subset our bams to a single chromosome, we have to index them. After subsetting we have to index again to view in IGV._
+
 This process takes only a minute or two. You will only get a message if there are any errors, so the job will simply stop running if everything runs smoothly.
 
 # Step 2: Copy files locally
