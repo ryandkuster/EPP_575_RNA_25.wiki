@@ -33,6 +33,7 @@ IGV requires that any BAM files loaded into IGV must be sorted and indexed. You 
 A BAM Index file, or BAI for short, is an external table of contents for its respective BAM file. This file contains no actual sequence data, instead containing the chromosome names for your organism of interest. On its own, a BAI file is useless, but with a corresponding BAM file, it allows programs to jump to a specific point in the BAM file without having to go through every other sequence in the file.
 
 ```
+cd $RNA
 mkdir 04_igv
 cd 04_igv
 ln -s ../03_mapping_star/Col_*h_rep1.Aligned.sortedByCoord.out.bam .
