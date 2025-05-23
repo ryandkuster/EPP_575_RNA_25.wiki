@@ -58,13 +58,13 @@ This process takes only a minute or two. You will only get a message if there ar
   <summary>Copy files using scp</summary>
   
 ```
-scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
+scp -r <your_username>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
 ```
 
 if this creates a port error, try:
 
 ```
-scp -r <your_username>@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
+scp -r <your_username>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
 ```
 
 ⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
