@@ -112,8 +112,30 @@ To zoom into a chromosome, you can use the zoom slider on the top right corner o
 
 You can also search for specific regions, for example, to search for NLP7 expression, you can search in this window:
 ```
-CP002687.1:12472745-12490832
+CP002687.1:12,472,745-12,490,832
 ```
+
+<img width="536" alt="Screenshot 2025-05-23 at 9 49 36 AM" src="https://github.com/user-attachments/assets/8e3891e2-2175-462d-93a8-fccb0740dc72" />
+
+
+To look at the DREB family of genes, look at this range:
+```
+CP002687.1:13,007,577-13,029,833
+```
+
+You may also want to adjust the scale of the bam alignments. To do so, click on `Select Tracks` along the top...
+
+<img width="551" alt="Screenshot 2025-05-23 at 9 50 41 AM" src="https://github.com/user-attachments/assets/6bbea525-e102-451b-87c3-7783267f06b3" />
+
+...then choose both bam tracks:
+
+<img width="252" alt="Screenshot 2025-05-23 at 9 51 35 AM" src="https://github.com/user-attachments/assets/23d79c2b-9896-4045-93ed-84012c8cf025" />
+
+Then use the gear icon on the right to set data range so both images have the same scale.
+
+<img width="274" alt="Screenshot 2025-05-23 at 9 52 05 AM" src="https://github.com/user-attachments/assets/123ca712-633b-4f32-9389-d6e113680d4e" />
+
+**What do you see?**
 
 ## Saving and Loading Sessions
 
