@@ -86,9 +86,16 @@ IGV allows you to load a new genome onto IGV: go to _Genomes > Local File ..._, 
 
 <img width="194" alt="Screenshot 2025-05-23 at 9 25 40 AM" src="https://github.com/user-attachments/assets/1d6b9c9d-28cc-4a30-b840-2f84342be554" />
 
+Be sure to select the .fna and .fai files.
+
+<img width="385" alt="Screenshot 2025-05-23 at 9 29 28 AM" src="https://github.com/user-attachments/assets/45b2eec5-0d36-45aa-bdc4-60f0231eb8d8" />
+
+
 ## Loading BAM Files and Genome Annotation
 
 Go to _Tracks > Local File ..._ and select one or more BAM (and .bai) files to load onto IGV. This will add two tracks for each BAM file - a Coverage track that shows how many reads, in total, cover a given base in the genome, and an Alignment track that shows each read in relation to the reference genome.
+
+
 
 ## Navigating IGV
 
