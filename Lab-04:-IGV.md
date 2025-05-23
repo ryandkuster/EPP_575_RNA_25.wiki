@@ -95,7 +95,13 @@ Be sure to select the .fna and .fai files.
 
 Go to _Tracks > Local File ..._ and select one or more BAM (and .bai) files to load onto IGV. This will add two tracks for each BAM file - a Coverage track that shows how many reads, in total, cover a given base in the genome, and an Alignment track that shows each read in relation to the reference genome.
 
+<img width="277" alt="Screenshot 2025-05-23 at 9 32 54 AM" src="https://github.com/user-attachments/assets/b3d97447-40c5-4349-b257-a5eb41a45a43" />
 
+Select both bams and their index files.
+
+<img width="299" alt="Screenshot 2025-05-23 at 9 33 16 AM" src="https://github.com/user-attachments/assets/7e0f0e58-048b-4f56-857f-5bdaa27ef3e6" />
+
+Finally, load the gff file as a track so we can see where gene annotations are located.
 
 ## Navigating IGV
 
