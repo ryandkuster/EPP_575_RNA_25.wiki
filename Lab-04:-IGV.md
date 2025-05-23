@@ -5,8 +5,12 @@ https://igv.org/app/
 ⚠️ In order to catch up with our previous exercises, please go to Open OnDemand or scp (secure copy) these pre-indexed files to your device:
 
 
-Directory: /lustre/isaac24/proj/UTK0386/completed/04_igv
+/lustre/isaac24/proj/UTK0386/completed/04_igv
 
+
+<details>
+  <summary>Copy files using scp</summary>
+  
 ```
 scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
 ```
@@ -16,6 +20,11 @@ if this creates a port error, try:
 ```
 scp -r <your_username>@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
 ```
+
+⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
+
+</details>
+
 
 # Step 1: Index BAM files
 
