@@ -94,7 +94,7 @@ STAR \
 
 ## **Output Formats**
 
-The BAM alignment file is binary in nature and is not readable by humans. Convert the BAM file to SAM file (human readable form) by  using samtools (optional):
+The BAM alignment file is binary in nature and is not readable by humans. Convert the BAM file to SAM file (human readable form) by using samtools. **You don't have to run this**, sam files are cumbersome and redundant if you have the bams, but bams are in binary so you can't see their contents in human readable form. The `/lustre/isaac24/proj/UTK0386/completed/03_mapping_star` directory has this example done!
 
 ```bash
 module load samtools/1.16.1-gcc
