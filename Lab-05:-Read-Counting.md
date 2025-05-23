@@ -75,6 +75,9 @@ featureCounts \
 
 If you have multiple files, a `for` loop can be employed, but the output count files will have to be stitched together later, which can be extra, unnecessary work.
 
+```bash
+conda deactivate
+```
 
 # Using HTSeq (optional)
 
