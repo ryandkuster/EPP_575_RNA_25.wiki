@@ -50,6 +50,9 @@ This process takes only a minute or two. You will only get a message if there ar
 /lustre/isaac24/proj/UTK0386/completed/04_igv
 
 
+<img width="1115" alt="Screenshot 2025-05-23 at 9 22 38 AM" src="https://github.com/user-attachments/assets/f19134c7-3e40-4d3b-b417-194c17d472b6" />
+
+
 <details>
   <summary>Copy files using scp</summary>
   
