@@ -53,14 +53,19 @@ We can investigate the number of genes in our count file using:
 wc -l Col_0h_rep1.counts.txt
 ```
 
-### 4. Count all samples from STAR
+Count all samples from STAR, how many do we have?
 
 
 ```
 ln -s ../03_mapping_star/*.bam .
 ```
 
+If you managed to run all the samples, there should be 6 bams.
+
 ```
+module load anaconda3/2024.06
+conda activate /lustre/isaac24/proj/UTK0386/conda/featurecounts
+
 featureCounts \
     -p \
     -s 2 \
