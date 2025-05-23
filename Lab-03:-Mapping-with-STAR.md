@@ -132,8 +132,8 @@ So far, we've been relying on an interactive version of the server using `salloc
 #SBATCH --qos=campus
 #SBATCH --time 0-05:00:00
 #SBATCH --nodes=1
-#SBATCH --mem=5G
-#SBATCH --ntasks-per-node=4
+#SBATCH --mem=10G
+#SBATCH --cpus-per-task=20
 
 module load star/2.7.6a
 
@@ -144,7 +144,7 @@ for R1 in *_1.fastq.gz; do
   STAR \
     --genomeDir ./Star_index \
     --readFilesIn $R1 $R2 \
-    --runThreadN 4 \
+    --runThreadN 16 \
     --readFilesCommand zcat \
     --outFileNamePrefix ${BASE}. \
     --outSAMtype BAM SortedByCoordinate \
