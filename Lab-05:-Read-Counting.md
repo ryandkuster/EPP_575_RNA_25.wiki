@@ -39,7 +39,7 @@ conda activate /lustre/isaac24/proj/UTK0386/conda/featurecounts
 featureCounts \
     -p \
     -s 2 \
-    -T 4 \
+    -T 8 \
     -t gene \
     -g ID \
     -F GTF \
@@ -69,7 +69,7 @@ conda activate /lustre/isaac24/proj/UTK0386/conda/featurecounts
 featureCounts \
     -p \
     -s 2 \
-    -T 4 \
+    -T 8 \
     -t gene \
     -g ID \
     -F GTF \
