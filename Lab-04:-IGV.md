@@ -52,7 +52,8 @@ This process takes only a minute or two. You will only get a message if there ar
 
 <img width="1115" alt="Screenshot 2025-05-23 at 9 22 38 AM" src="https://github.com/user-attachments/assets/f19134c7-3e40-4d3b-b417-194c17d472b6" />
 
-This may take 5+ minutes to fully download.
+> [!NOTE]
+> _This may take 5+ minutes to fully download._
 
 <details>
   <summary>Copy files using scp</summary>
