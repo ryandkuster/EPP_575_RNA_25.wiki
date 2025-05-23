@@ -158,7 +158,7 @@ sbatch 03_run_star_map_loop.sbatch
 ...and you can check the progress of the submission using:
 
 ```
-squeue -u <your username>
+squeue --me
 ```
 
 To find out more about sbatch on ISAAC-NG, see the OIT help pages on [running jobs](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/running-jobs-new-cluster-kpb/), particularly the `SBATCH Flags` and `Submitting Jobs with Slurm` topics.
