@@ -15,10 +15,6 @@ Aligning reads with STAR is a two-step process:
 ## **Running STAR**
 ### 1. Make folder to store index files 
 
-Load STAR module:
-```
-module load star/2.7.6a
-```
 
 ```
 cd $RNA
@@ -33,6 +29,12 @@ cd ..
 ```
 
 ### 2. Generation of Index Files: Input files (Reference Genome, FASTA) and (Annotation, GFF)
+
+
+Load STAR module:
+```
+module load star/2.7.6a
+```
 
 (~3 minutes to run)
 ```
