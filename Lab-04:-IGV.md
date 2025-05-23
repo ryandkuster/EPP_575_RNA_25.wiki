@@ -14,8 +14,8 @@ cd $RNA
 mkdir 04_igv
 cd 04_igv
 ln -s ../03_mapping_star/Col_*h_rep1.Aligned.sortedByCoord.out.bam .
-ln /lustre/isaac24/proj/UTK0386/data/reference/GCA_000001735.2_TAIR10.1_genomic.fna .
-ln /lustre/isaac24/proj/UTK0386/data/reference/genomic_modified.gff .
+ln -s /lustre/isaac24/proj/UTK0386/data/reference/GCA_000001735.2_TAIR10.1_genomic.fna .
+ln -s /lustre/isaac24/proj/UTK0386/data/reference/genomic_modified.gff .
 ```
 
 
