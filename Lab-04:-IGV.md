@@ -2,8 +2,10 @@ After running an alignment tool, you may be interested in visualizing how your r
 
 https://igv.org/app/
 
-⚠️ In order to catch up with our previous exercises, please scp (secure copy) these pre-indexed files to your device:
+⚠️ In order to catch up with our previous exercises, please go to Open OnDemand or scp (secure copy) these pre-indexed files to your device:
 
+
+Directory: /lustre/isaac24/proj/UTK0386/completed/04_igv
 
 ```
 scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
