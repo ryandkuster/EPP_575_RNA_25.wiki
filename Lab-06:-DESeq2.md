@@ -1,6 +1,6 @@
 # Setup
 
-Before you begin, you should already have the R packages installed, but if not please follow the install guide for the relevant packages [here](https://github.com/ryandkuster/EPP_575_RNA/wiki/Installing-relevant-R%2C-RStudio-%28posit%29%2C-and-R-packages).
+Before you begin, you should already have the R packages installed, but if not please follow the install guide for the relevant packages [here](https://github.com/ryandkuster/EPP_575_RNA_25/wiki/Installing-relevant-R%2C-RStudio-%28posit%29%2C-and-R-packages).
 
 The R script for this lab can be found at [this link](https://github.com/ryandkuster/EPP_575_RNA/tree/main/data/R_materials), and you should already have it download from our previous exercises.
 
