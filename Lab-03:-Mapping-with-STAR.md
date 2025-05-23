@@ -113,7 +113,7 @@ for R1 in *_1.fastq.gz; do
   STAR \
     --genomeDir ./Star_index \
     --readFilesIn $R1 $R2 \
-    --runThreadN 2 \
+    --runThreadN 8 \
     --readFilesCommand zcat \
     --outFileNamePrefix ${BASE}. \
     --outSAMtype BAM SortedByCoordinate
