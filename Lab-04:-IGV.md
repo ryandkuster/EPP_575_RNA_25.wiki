@@ -18,17 +18,24 @@ ln -s /lustre/isaac24/proj/UTK0386/data/reference/GCA_000001735.2_TAIR10.1_genom
 ln -s /lustre/isaac24/proj/UTK0386/data/reference/genomic_modified.gff .
 ```
 
+The following steps will limit the bam file to chromosome **CP002687.1** in Arabidopsis, then produce an index file so we can view in IGV.
 
-To index our bam files and reference, run the following command:
+To subset/index our bam files and reference, run the following command:
 
 ```
 module load samtools/1.16.1-gcc
-samtools index Col_0h_rep1.Aligned.sortedByCoord.out.bam
-samtools index Col_3h_rep1.Aligned.sortedByCoord.out.bam
+
+
+samtools view -b Col_0h_rep1.Aligned.sortedByCoord.out.bam CP002687.1 > Col_0h_rep1_CP002687.1.bam
+samtools view -b Col_3h_rep1.Aligned.sortedByCoord.out.bam CP002687.1 > Col_3h_rep1_CP002687.1.bam
+
+samtools index Col_0h_rep1_CP002687.1.bam
+samtools index Col_3h_rep1_CP002687.1.bam
+
 samtools faidx GCA_000001735.2_TAIR10.1_genomic.fna
 ```
 
-This process takes only a minute. You will only get a message if there are any errors, so the job will simply stop running if everything runs smoothly.
+This process takes only a minute or two. You will only get a message if there are any errors, so the job will simply stop running if everything runs smoothly.
 
 # Step 2: Copy files locally
 
