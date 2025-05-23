@@ -25,6 +25,8 @@ To subset/index our bam files and reference, run the following command:
 ```
 module load samtools/1.16.1-gcc
 
+samtools index Col_0h_rep1.Aligned.sortedByCoord.out.bam
+samtools index Col_3h_rep1.Aligned.sortedByCoord.out.bam
 
 samtools view -b Col_0h_rep1.Aligned.sortedByCoord.out.bam CP002687.1 > Col_0h_rep1_CP002687.1.bam
 samtools view -b Col_3h_rep1.Aligned.sortedByCoord.out.bam CP002687.1 > Col_3h_rep1_CP002687.1.bam
