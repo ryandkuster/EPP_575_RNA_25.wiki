@@ -10,7 +10,7 @@ If you don't already have the github data downloaded:
 git clone https://github.com/ryandkuster/EPP_575_RNA.git
 ```
 
-You'll need your count file from the featureCounts step. Use `scp` to copy it to your local device:
+You'll need your count file from the featureCounts step. Use Open OnDemand or `scp` to copy it to your local device:
 
 /lustre/isaac24/proj/UTK0386/analysis/<your_folder>/05_count/combined.counts.txt
 
