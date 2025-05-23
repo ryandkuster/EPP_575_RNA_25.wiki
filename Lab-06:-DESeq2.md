@@ -120,3 +120,8 @@ pheatmap(mat, cluster_rows=TRUE, show_rownames=TRUE,
 ```
 
 
+## Go futher!
+
+Check out more information for any interesting gene patterns you find on the TAIR database.
+
+https://www.arabidopsis.org/locus?name=AT4G25480
