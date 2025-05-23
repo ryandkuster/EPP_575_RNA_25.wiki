@@ -42,7 +42,7 @@ STAR \
 --runMode genomeGenerate \
 --genomeDir ./Star_index \
 --genomeFastaFiles ./Star_index/GCA_000001735.2_TAIR10.1_genomic.fna \
---runThreadN 4 \
+--runThreadN 8 \
 --genomeSAindexNbases 12 \
 --sjdbGTFfile ./Star_index/genomic_modified.gff \
 --sjdbGTFtagExonParentTranscript Parent \
