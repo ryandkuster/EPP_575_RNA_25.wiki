@@ -79,7 +79,7 @@ If you have multiple files, a `for` loop can be employed, but the output count f
 conda deactivate
 ```
 
-# Using HTSeq (optional)
+# Using HTSeq (optional, it may take awhile)
 
 Helpful links:
 - [HTSeq documentation](https://htseq.readthedocs.io/en/master/)
