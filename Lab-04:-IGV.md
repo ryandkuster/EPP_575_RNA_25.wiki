@@ -52,6 +52,7 @@ This process takes only a minute or two. You will only get a message if there ar
 
 <img width="1115" alt="Screenshot 2025-05-23 at 9 22 38 AM" src="https://github.com/user-attachments/assets/f19134c7-3e40-4d3b-b417-194c17d472b6" />
 
+This may take 5+ minutes to fully download.
 
 <details>
   <summary>Copy files using scp</summary>
@@ -70,32 +71,19 @@ scp -r <your_username>@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/complete
 
 </details>
 
-# Step 3: Access IGV
+
+# Step 3: Load Data Onto IGV
+
 
 Go to IGV's [web browser app](https://igv.org/app). While a downloadable version is available, we prefer using this version to avoid OS errors and installation.
-
-# Step 3: Copy BAM and Index Files
-
-Since we'll be using IGV as a broser/desktop program, you will need to copy all of your files from the server to your personal computer.
-
-I usually create a new directory in my Downloads folder, and load the files there. If you aren't sure where this is in relation to your default folder on terminal, you can access it by doing this:
-
-```
-cd ~/Downloads
-```
-
-Once you are within your Downloads folder, run the following commands:
-
-```
-scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/analysis/<your_username>/04_igv .
-```
-⚠️ note that here we're using one of the `data transfer nodes` (dtn1) to transfer our files. This is required for scp copying data to and from ISAAC-NG.
-
-# Step 4: Load Data Onto IGV
 
 ## Loading a Genome Sequence
 
 IGV allows you to load a new genome onto IGV: go to _Genomes > Local File ..._, and select your genome Fasta file and .fai files used as the reference.
+
+## Loading Genome
+
+<img width="194" alt="Screenshot 2025-05-23 at 9 25 40 AM" src="https://github.com/user-attachments/assets/1d6b9c9d-28cc-4a30-b840-2f84342be554" />
 
 ## Loading BAM Files and Genome Annotation
 
