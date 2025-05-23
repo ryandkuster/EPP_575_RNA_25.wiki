@@ -2,29 +2,6 @@ After running an alignment tool, you may be interested in visualizing how your r
 
 https://igv.org/app/
 
-⚠️ In order to catch up with our previous exercises, please go to [Open OnDemand](http://login.isaac.tennessee.edu/) or scp (secure copy) these pre-indexed files to your device:
-
-
-/lustre/isaac24/proj/UTK0386/completed/04_igv
-
-
-<details>
-  <summary>Copy files using scp</summary>
-  
-```
-scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
-```
-
-if this creates a port error, try:
-
-```
-scp -r <your_username>@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
-```
-
-⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
-
-</details>
-
 
 # Step 1: Index BAM files
 
@@ -53,7 +30,32 @@ samtools faidx GCA_000001735.2_TAIR10.1_genomic.fna
 
 This process takes only a minute. You will only get a message if there are any errors, so the job will simply stop running if everything runs smoothly.
 
-# Step 2: Access IGV
+# Step 2: Copy files locally
+
+⚠️ In order to catch up with our previous exercises, please go to [Open OnDemand](http://login.isaac.tennessee.edu/) or scp (secure copy) these pre-indexed files to your device:
+
+
+/lustre/isaac24/proj/UTK0386/completed/04_igv
+
+
+<details>
+  <summary>Copy files using scp</summary>
+  
+```
+scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
+```
+
+if this creates a port error, try:
+
+```
+scp -r <your_username>@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
+```
+
+⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
+
+</details>
+
+# Step 3: Access IGV
 
 Go to IGV's [web browser app](https://igv.org/app). While a downloadable version is available, we prefer using this version to avoid OS errors and installation.
 
