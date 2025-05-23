@@ -65,7 +65,7 @@ Now download the file to your computer:
   <summary>Copy files using scp</summary>
   
 ```
-scp -r <your_username>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/analysis/<your_username>/02_fastqc/fastqc_output/*html .
+scp -r <your_username>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/analysis/<your_username>/02_fastqc/fastqc_output/*html .
 ```
 ⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
 
