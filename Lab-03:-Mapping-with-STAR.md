@@ -94,9 +94,12 @@ STAR \
 
 ## **Output Formats**
 
-The BAM alignment file is binary in nature and is not readable by humans. Convert the BAM file to SAM file (human readable form) by  using SAMTOOLS:
+The BAM alignment file is binary in nature and is not readable by humans. Convert the BAM file to SAM file (human readable form) by  using samtools (optional):
 
-`samtools view -h Col_0h_rep1.Aligned.sortedByCoord.out.bam > Col_0h_rep1.Aligned.sortedByCoord.out.sam`
+```bash
+module load samtools/1.16.1-gcc
+samtools view -h Col_0h_rep1.Aligned.sortedByCoord.out.bam > Col_0h_rep1.Aligned.sortedByCoord.out.sam`
+```
 
 ## **Running STAR in a loop**
 
