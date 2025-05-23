@@ -54,7 +54,7 @@ This process takes only a minute. You will only get a message if there are any e
 
 # Step 2: Access IGV
 
-Go to IGV's [web browser app](https://igv.org/app). While a downloadable version is available, we prefer using this version.
+Go to IGV's [web browser app](https://igv.org/app). While a downloadable version is available, we prefer using this version to avoid OS errors and installation.
 
 # Step 3: Copy BAM and Index Files
 
