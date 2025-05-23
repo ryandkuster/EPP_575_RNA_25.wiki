@@ -98,7 +98,7 @@ The BAM alignment file is binary in nature and is not readable by humans. Conver
 
 ```bash
 module load samtools/1.16.1-gcc
-samtools view -h Col_0h_rep1.Aligned.sortedByCoord.out.bam > Col_0h_rep1.Aligned.sortedByCoord.out.sam`
+samtools view -h Col_0h_rep1.Aligned.sortedByCoord.out.bam > Col_0h_rep1.Aligned.sortedByCoord.out.sam
 ```
 
 ## **Running STAR in a loop**
