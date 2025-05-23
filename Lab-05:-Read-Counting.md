@@ -73,32 +73,10 @@ featureCounts \
     *bam
 ```
 
-
-**OPTIONAL**: If you have multiple files, a `for` loop can be employed.
-
-```
-for i in *bam ; do
-BASE=$( basename ${i%%.Aligned.sortedByCoord.out.bam} )
-featureCounts \
-    -p \
-    -s 2 \
-    -T 4 \
-    -t gene \
-    -g ID \
-    -F GTF \
-    -a genomic_modified.gff \
-    -o ${BASE}.counts.txt \
-    ${BASE}.Aligned.sortedByCoord.out.bam
-done
-```
+If you have multiple files, a `for` loop can be employed, but the output count files will have to be stitched together later, which can be extra, unnecessary work.
 
 
-
-
-
-
-
-# Using HTSeq (completely optional)
+# Using HTSeq (optional)
 
 Helpful links:
 - [HTSeq documentation](https://htseq.readthedocs.io/en/master/)
