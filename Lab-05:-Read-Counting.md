@@ -13,40 +13,29 @@ Today we'll use the program [featureCounts](https://subread.sourceforge.net/feat
 
 Go ahead and request resources:
 
-```
-#!/bin/bash
-
-salloc --account isaac-UTK0386 \
-       --partition=short \
-       --qos=short \
-       --nodes=1 \
-       --ntasks=4 \
-       --mem=5G \
-       --time=0-02:30:00
+```bash
+cd $RNA
+bash 01_tour/srun.sh
 ```
 
 ### 1. Prepare a counts directory
 
-Change to your analysis directory and run the following:
+Change to your analysis directory and run the following to link the bam files from the previous STAR mapping results along with the gff file.
 
 ```
+cd $RNA
 mkdir 05_count
 cd 05_count
-```
 
-### 2. Link the bam files from the previous STAR mapping results along with the gff file.
-```
 ln -s /lustre/isaac24/proj/UTK0386/completed/03_mapping_star/*bam .
 ln -s /lustre/isaac24/proj/UTK0386/data/reference/genomic_modified.gff .
 ```
 
-### 3. Load and run featureCounts
+Load and run featureCounts
 ```
 module load anaconda3/2024.06
 conda activate /lustre/isaac24/proj/UTK0386/conda/featurecounts
-```
 
-```
 featureCounts \
     -p \
     -s 2 \
