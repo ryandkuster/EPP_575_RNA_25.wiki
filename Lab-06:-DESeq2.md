@@ -12,6 +12,12 @@ git clone https://github.com/ryandkuster/EPP_575_RNA.git
 
 You'll need your count file from the featureCounts step. Use `scp` to copy it to your local device:
 
+/lustre/isaac24/proj/UTK0386/analysis/<your_folder>/05_count/combined.counts.txt
+
+*or*
+
+/lustre/isaac24/proj/UTK0386/completed/05_counts/combined.counts.txt
+
 ```
 scp <your_netid>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/analysis/<your_folder>/05_count/combined.counts.txt .
 ```
