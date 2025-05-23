@@ -74,7 +74,7 @@ In general, for --sjdbGTFfile files STAR only processes lines which have --sjdbG
 STAR \
  --genomeDir ./Star_index \
  --readFilesIn ./Col_0h_rep1_1.fastq.gz ./Col_0h_rep1_2.fastq.gz \
- --runThreadN 4 \
+ --runThreadN 8 \
  --readFilesCommand zcat \
  --outFileNamePrefix ./Col_0h_rep1. \
  --outSAMtype BAM SortedByCoordinate
