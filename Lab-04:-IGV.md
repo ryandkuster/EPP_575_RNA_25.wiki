@@ -2,7 +2,6 @@ After running an alignment tool, you may be interested in visualizing how your r
 
 https://igv.org/app/
 
-
 # Step 1: Index BAM files
 
 IGV requires that any BAM files loaded into IGV must be sorted and indexed. You have already completed the first step, by outputting sorted BAM files with STAR, so we will focus on indexing a file.
@@ -104,6 +103,10 @@ Select both bams and their index files.
 Finally, load the gff file as a track so we can see where gene annotations are located.
 
 ## Navigating IGV
+
+First, we'll want to focus on chromosome CP002687.1, which we can select along the top toolbar:
+
+<img width="303" alt="Screenshot 2025-05-23 at 9 37 02 AM" src="https://github.com/user-attachments/assets/35f0a3be-d08a-4400-8a94-4375e1b8e27a" />
 
 To zoom into a chromosome, you can use the zoom slider on the top right corner of IGV, the `+` or `-` keys on your computer, or click and drag on the genome ruler to select an area of interest.
 
