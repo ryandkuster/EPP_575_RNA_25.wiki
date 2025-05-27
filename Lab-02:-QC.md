@@ -85,6 +85,8 @@ Once you have both FastQC html files, we can run MultiQC to aggregate our result
 module load anaconda3/2024.06
 conda activate /lustre/isaac24/proj/UTK0386/conda/multiqc
 ```
+> [!NOTE]
+> _Using conda for the first time may require you to run `conda init`, followed by `source ~/.bashrc` to use it._
 
 In the same directory you ran FastQC, run the following command:
 
