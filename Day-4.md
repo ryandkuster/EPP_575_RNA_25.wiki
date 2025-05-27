@@ -5,11 +5,11 @@
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
 |9:00    |IGV catch-up               |                                    |              |
-|9:10    |[Counting (HTSeq and featureCounts)](https://docs.google.com/presentation/d/12jKjq3PaYqmVrV6nx6Lvd9geYom3KOTjdMmGsMCbtb4/edit?usp=share_link)|                             |Ryan          |
-|9:20    |[Pseudoalignment with Salmon](https://docs.google.com/presentation/d/1ZSgXC4yJkuwQrx6O1scihr2PdY8ghny_BJCkFx4mxLM/edit?usp=share_link)|                                    |Ryan          |
+|9:10    |[Counting (HTSeq and featureCounts)](https://docs.google.com/presentation/d/10fo_MchPHSZyE_ApC4UcF1KwRNaJhP94exMxabdQvA0/edit?usp=share_link)|                             |Ryan          |
+|9:20    |[Pseudoalignment with Salmon](https://docs.google.com/presentation/d/1YbKzIx3Uq613OEh6cOtk4VkwfN7m7vBMWcutVEweTAM/edit?usp=share_link)|                                    |Ryan          |
 |9:30    |                           |[[Lab 05: Read Counting]]           |Ryan          |
 |9:40    |                           |                                    |              |
-|9:50    |[Count normalization and analysis](https://docs.google.com/presentation/d/1UfRNi5ZccvYMhTTxjEgOi8heV4D1evXc5zPa2N4A7HY/edit?usp=sharing)|                               |Ryan          |
+|9:50    |[Count normalization and analysis](https://docs.google.com/presentation/d/1aYvJbZr-z0263aOiSDY2E5xdMcaU1T7OIzPKzahH64k/edit?usp=share_link)|                               |Ryan          |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |                           |                                    |              |
