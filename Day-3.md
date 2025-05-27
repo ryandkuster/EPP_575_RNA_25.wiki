@@ -5,14 +5,14 @@
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
 |9:00    |catch up                   |                                    |              |
-|9:10    |[Introduce dataset](https://docs.google.com/presentation/d/176w2ileT7rYOrbUiytSIfXAJjVWb6xYHSxM51HDBsB8/edit?usp=share_link)|                                    |Ryan          |
+|9:10    |[Introduce dataset](https://docs.google.com/presentation/d/14jCNBCDJJ3d6jyXV3c0X8YDpHIQnovUX8Kx3S5NQzrU/edit?usp=share_link)|                                    |Ryan          |
 |9:20    |                           |[[Lab 01: Tour of ISAAC NG]]        |Ryan          |
 |9:30    |[Library prep and trimming](https://docs.google.com/presentation/d/1bHomWT3y2YInABfl95HvJ-OtPSFHJmta/edit?usp=sharing&ouid=107066011727784164153&rtpof=true&sd=true) |                                    |Holly           |
 |9:40    |                           |                                    |              |
 |9:50    |                           |[[Lab 02: QC]]                      |Allyson           |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
-|10:20   |[Mapping With STAR](https://docs.google.com/presentation/d/14jCNBCDJJ3d6jyXV3c0X8YDpHIQnovUX8Kx3S5NQzrU/edit?usp=share_link)      |                                    |Ryan           |
+|10:20   |[Mapping With STAR](https://drive.google.com/file/d/1Dji5i2pXS2wxl6xoUWInyYZqVaSTnq8V/view?usp=sharing)      |                                    |Ryan           |
 |10:30   |                           |                                    |              |
 |10:40   |                           |[[Lab 03: Mapping with STAR]]       |Allyson           |
 |10:50   |                           |                                    |              |
