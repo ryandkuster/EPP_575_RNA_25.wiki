@@ -6,7 +6,7 @@
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
-|9:00    |[Introduction and Syllabus](https://docs.google.com/presentation/d/1nH1NU45lAcogS73NYDe2iUG6y10rYoeatMoOYczugjE/edit?usp=share_link)|                                    |Ryan|
+|9:00    |[Introduction and Syllabus](https://docs.google.com/presentation/d/157Z3zVD1EF-x3JUMmNxTILcETuK1Ad95kmmTYIF9Q6U/edit?usp=share_link)|                                    |Ryan|
 |9:10    |                           |                                    |              |
 |9:20    |                           |                                    |              |
 |9:30    |[[01 Introducting the Shell]]|[SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)| Ryan |
