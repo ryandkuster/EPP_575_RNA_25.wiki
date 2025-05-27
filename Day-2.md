@@ -16,7 +16,7 @@
 |10:30   |                           |                                    |              |
 |10:40   |                           |                                    |              |
 |10:50   | File formats: gff3        |                                    |              |
-|11:00   |[Introduction to RNA-Seq](https://docs.google.com/presentation/d/1TTXhQeS8MtFxOJswj5XvQg-U7FTyqSET6OlX9SW0vJw/edit?usp=sharing)|                                    |Ryan          |
+|11:00   |[Introduction to RNA-Seq](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?usp=share_link)|                                    |Ryan          |
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |
 
