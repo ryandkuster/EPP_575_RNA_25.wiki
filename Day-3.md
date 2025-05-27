@@ -12,7 +12,7 @@
 |9:50    |                           |[[Lab 02: QC]]                      |Allyson           |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
-|10:20   |[Mapping With STAR](https://docs.google.com/presentation/d/1DiLOJiwQJWiQbgqQFFIxgVxOTIo4SLTE/edit?usp=sharing&ouid=107066011727784164153&rtpof=true&sd=true)      |                                    |Ryan           |
+|10:20   |[Mapping With STAR](https://docs.google.com/presentation/d/14jCNBCDJJ3d6jyXV3c0X8YDpHIQnovUX8Kx3S5NQzrU/edit?usp=share_link)      |                                    |Ryan           |
 |10:30   |                           |                                    |              |
 |10:40   |                           |[[Lab 03: Mapping with STAR]]       |Allyson           |
 |10:50   |                           |                                    |              |
