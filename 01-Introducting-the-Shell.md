@@ -32,3 +32,10 @@ unzip shell-lesson-data.zip
 git clone https://github.com/ryandkuster/EPP_575_RNA_25.git
 ```
 
+# Nifty way to view directory structure:
+
+```bash
+cp /lustre/isaac24/proj/UTK0386/src/scripts/tree.sh ~
+cd
+bash ~/tree.sh command_line_practice/ 3
+```
