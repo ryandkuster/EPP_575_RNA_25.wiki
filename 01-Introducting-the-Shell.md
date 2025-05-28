@@ -6,6 +6,10 @@
 
 Let's begin by making sure everyone has a working terminal instance.
 
+Use Open OnDemand:
+
+https://login2.isaac.utk.edu/pun/sys/dashboard
+
 ## Setting up your directory for this course
 
 It's jumping ahead a bit to some later commands, but don't worry, we'll be going over all of these commands in depth soon! For now, we'll change to a directory of our choice for this workshop. If you're not sure where to store things, your $HOME directory is a fine place for now.
