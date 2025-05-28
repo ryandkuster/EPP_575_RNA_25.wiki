@@ -53,7 +53,7 @@ ls -F shell-lesson-data
 Within `shell-lesson-data`, we see a directory called `exercise-data`. Let's toggle into this directory with the command `cd` (aka 'change directory').
 
 ```
-cd shell-lesson-data/exercise-data
+cd ~/command_line_practice/shell-lesson-data/exercise-data
 ```
 
 You can go back directories by using `..` (which denotes the **parent** directory):
@@ -72,12 +72,12 @@ Instead of using the `..` notation, we can also use relative (partial) and absol
 
 Relative path (starting point is the current directory `Desktop`):
 ```
-cd shell-lesson-data/exercise-data/alkanes
+cd ~/command_line_practice/shell-lesson-data/exercise-data/alkanes
 ```
 
 Absolute path (entire path from the root directory, indicated by a leading slash):
 ```
-cd /Users/<username>/shell-lesson-data/exercise-data/alkanes
+cd /Users/<username>/command_line_practice/shell-lesson-data/exercise-data/alkanes
 ```
 
 ### Shortcuts
