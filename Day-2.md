@@ -15,10 +15,10 @@
 |10:20   | [[07 Finding Things]]     |[SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html)| Trinity |
 |10:30   |                           |                                    |              |
 |10:40   |                           |                                    |              |
-|10:50   | File formats: gff3        |                                    |              |
+|10:50   |                           |                                    |              |
 |11:00   |[Introduction to RNA-Seq](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?usp=share_link)|                                    |Ryan          |
 |11:10   |                           |                                    |              |
-|11:20   |                           |                                    |              |
+|11:20   |[File formats in depth](https://docs.google.com/presentation/d/126pHTbWGPcZGIre5suwahxrK_HjIN0JXOB8_YJRSm48/edit?usp=share_link) |                                    |Ryan|
 
 ## Day 2 Assignment:
 
