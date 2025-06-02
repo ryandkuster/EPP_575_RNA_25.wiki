@@ -1,5 +1,15 @@
 After running an alignment tool, you may be interested in visualizing how your reads align with your genome of interest. A popular tool for this job is Broad Institute's [Interactive Genome Viewer (IGV)](https://software.broadinstitute.org/software/igv/), a Java-based desktop application for viewing large, integrated genomics datasets. IGV supports a wide variety of data types, including the results of STAR Alignment. This Lab will teach you how to download IGV, how to load your data into IGV, and how to use IGV.
 
+To get the pre-indexed files, you can copy files from the `completed` directory:
+
+```bash
+cd $RNA
+mkdir -p 04_igv
+cd 04_igv
+
+ln -s /lustre/isaac24/proj/UTK0386/completed/04_igv/* .
+```
+
 https://igv.org/app/
 
 # Step 1: Index BAM files
@@ -10,7 +20,7 @@ A BAM Index file, or BAI for short, is an external table of contents for its res
 
 ```
 cd $RNA
-mkdir 04_igv
+mkdir -p 04_igv
 cd 04_igv
 ln -s ../03_mapping_star/Col_*h_rep1.Aligned.sortedByCoord.out.bam .
 ln -s /lustre/isaac24/proj/UTK0386/data/reference/GCA_000001735.2_TAIR10.1_genomic.fna .
