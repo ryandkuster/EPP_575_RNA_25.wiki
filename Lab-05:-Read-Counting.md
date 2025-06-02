@@ -57,7 +57,7 @@ Count all samples from STAR, how many do we have?
 
 
 ```
-ln -s ../03_mapping_star/*.bam .
+ln -s /lustre/isaac24/proj/UTK0386/completed/03_mapping_star/*bam .
 ```
 
 If you managed to run all the samples, there should be 6 bams.
