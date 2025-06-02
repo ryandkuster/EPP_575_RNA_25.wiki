@@ -15,7 +15,7 @@ Go ahead and request resources:
 
 ```bash
 cd $RNA
-bash 01_tour/srun.sh
+bash /lustre/isaac24/proj/UTK0386/src/scripts/srun.sh
 ```
 
 ### 1. Prepare a counts directory
