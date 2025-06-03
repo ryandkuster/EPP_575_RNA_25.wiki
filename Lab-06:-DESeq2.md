@@ -2,7 +2,7 @@
 
 Before you begin, you should already have the R packages installed, but if not please follow the install guide for the relevant packages [here](https://github.com/ryandkuster/EPP_575_RNA_25/wiki/Installing-relevant-R%2C-RStudio-%28posit%29%2C-and-R-packages).
 
-The R script ([DESeq_STAR.R](https://github.com/ryandkuster/EPP_575_RNA_25/blob/main/data/R_materials/DESeq_STAR.R)) for this lab can be found at [this link](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main/data/R_materials), and you should already have it downloaded from our previous exercises.
+The R script ([salmon_deseq.R](https://github.com/ryandkuster/EPP_575_RNA_25/blob/main/data/R_materials/salmon_deseq.R)) for this lab can be found at [this link](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main/data/R_materials), and you might already have it downloaded from our previous exercises.
 
 If you don't already have the github data downloaded:
 
@@ -38,85 +38,75 @@ The R script `DESeq_STAR.R` which can be found in EPP_575_RNA/data/R_materials/D
 ### DESeq_STAR.R file contents
 
 ```r
-library(DESeq2)
+library(tidyverse)
+library(tximport)
+library(GenomicFeatures)
 library(pheatmap)
+library(DESeq2)
 
 
-setwd("~/Downloads/05_counts/")
+BiocManager::install("DEGreport")
+library(DEGreport)
 
-# open the featureCounts matrix as a matrix
-counts <- read.table("combined.counts.txt", sep="\t", header=TRUE, row.names="Geneid")
+# create a workding directory
+setwd("/Users/ryankuster/Documents/github/EPP_575_RNA_25/data/salmon_output")
 
-# keep only the sample count columns
-counts <- counts[, (ncol(counts)-5):ncol(counts)]
+# give the full path to the "salmon_results" (it should end in "salmon_results"
+salmon_dir <- "/Users/ryankuster/Documents/github/EPP_575_RNA_25/data/salmon_output"
 
-sample_id <- colnames(counts)
-sample_id <- sapply(strsplit(sample_id, "[.]"), "[", 1)
-colnames(counts) <- sample_id
-counts <- as.matrix(counts)
+# load the gff3 file, then create a transcript database/dataframe for use with deseq
+txdb <- makeTxDbFromGFF("/Users/ryankuster/Downloads/EPP_575_RNA_25/IGV/genomic_modified.gff")
+keytypes(txdb)
+k <- keys(txdb, keytype = "CDSNAME")
+str(k)
 
-# create a sample dataframe where sample ids are in the SAME ORDER as counts matrix above
-hours_cold <- sapply(strsplit(sample_id, "_"), "[", 2)
-rep <- sapply(strsplit(sample_id, "_"), "[", 3)
-samples <- data.frame(sample_id, hours_cold, rep)
-rownames(samples) <- samples$sample_id
-samples <- samples[, -1]
+txdf = AnnotationDbi::select(txdb, k, "GENEID", "CDSNAME")
 
-# create a DESeq object from our matrix
-dds <- DESeqDataSetFromMatrix(countData = counts,
-                              colData = samples,
-                              design = ~ hours_cold)
+samples <- read_csv("/Users/ryankuster/Downloads/EPP_575_RNA_25/DESEQ/salmon_output/salmon_data.csv")
+Qfiles <- file.path(salmon_dir, samples$quant_file)
 
-# run the DESeq!
-dds <- DESeq(dds)
+# this step imports the count data from salmon
+txi <- tximport(files = Qfiles, type = "salmon", txOut = TRUE)
+head(txi$counts)
+colnames(txi$counts) <- samples$sample_id
+
+# convert fields to factors
+samples$treatment = factor(samples$treatment)
+samples$time = factor(samples$time)
+samples$replicate = factor(samples$replicate)
+
+# now we convert the txi object into a deseq-formatted object
+dds <- DESeqDataSetFromTximport(txi = txi, colData = samples, design = ~ treatment + time + treatment:time)
+dds <- DESeq(dds, test="LRT", reduced = ~ treatment + time)
+dds <- dds[which(mcols(dds)$fullBetaConv),]
+res_LRT <- results(dds)
+
+# plot dispersion
 plotDispEsts(dds)
+vsd <- vst(dds)
+plotPCA(vsd, intgroup = c("time"))
+plotPCA(vsd, intgroup = c("replicate"))
+plotPCA(vsd, intgroup = c("treatment"))
 
-rld <- rlog(dds, blind = FALSE)
-plotPCA(rld, intgroup = c("hours_cold"))
-
-res <- results(dds, alpha = 0.05, contrast = c("hours_cold", "0h", "3h"))
-res_ord <- res[order(res$padj, -abs(res$log2FoldChange)),]
-write.csv(res_ord, file="star_featurecounts_results.csv")
+################################################################################
+# summarize results
+res <- results(dds)
+head(res)
 summary(res)
-plotMA(res, ylim=c(-10, 10))
 
-res_sig <- as.data.frame(res[ which(res$padj < 0.05),])
+# create a contrast with lfcThreshold and alpha cutoff (first list item is condition from samples object)
+# here are contrasts we can do:
+
+res_treatment <- results(dds, alpha = 0.05, contrast = c("treatment", "Col", "minusEGTA"))
+res_time <- results(dds, alpha = 0.05, contrast = c("time", "3h", "0h"))
+
+plotMA(res_treatment, ylim=c(-12,12))
+plotMA(res_time, ylim=c(-12,12))
+
+res_sig <- as.data.frame(res_treatment[ which(res_treatment$padj < 0.05),])
 res_sig <- res_sig[order(res_sig$padj, -abs(res_sig$log2FoldChange)),]
 
-write.csv(res_sig, file="star_featurecounts_sig_results.csv")
-summary(res_sig)
-
-# these steps can be used to find individual points on the graph
-# after running "identify", click on the plot, then hit "finish" button in top right of plot
-plotMA(res, ylim=c(-10, 10))
-idx <- identify(res$baseMean, res$log2FoldChange)
-rownames(res)[idx]
-
-
-# optional volcano plot
-library(apeglm)
-library(EnhancedVolcano)
-library(ggpubr)
-
-EnhancedVolcano(res, x = 'log2FoldChange',
-                lab = row.names(res),
-                pCutoff = 1e-100,
-                FCcutoff = 2,
-                y = 'padj',)
-
-# create a plot for a single gene
-plotCounts(dds, gene="gene-AT4G25480", intgroup="hours_cold")
-
-# create a heatmap
-# first run vst (quickly estimate dispersion trend and apply a variance stabilizing transformation)
-vsd <- vst(dds)
-
-mat <- assay(vsd)[ head(order(-abs(res$log2FoldChange)), 20), ]
-mat <- mat - rowMeans(mat) 
-mat <- data.frame(mat)
-
-pheatmap(mat, cluster_rows=TRUE, show_rownames=TRUE,
-         cluster_cols=TRUE)
+write.csv(res_sig, file="salmon_featurecounts_sig_results.csv")
 ```
 
 
