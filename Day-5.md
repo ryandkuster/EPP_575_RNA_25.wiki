@@ -34,7 +34,7 @@ Send a screenshot or saved image of the original MA plot, then, adjust the alpha
 
 ## Writing Assignment
 
-Finally, don't forget that the *Journal Article Writing Assignment* is due one week from today on June 18th. Please feel free to turn this in earlier.
+Finally, don't forget that the *Journal Article Writing Assignment* is due one week from today on June 10th. Please feel free to turn this in earlier.
 
 Each student will select a peer-reviewed journal article about RNA-Seq analysis relevant to their field of research and write a two page summary and critical review of the experimental design and analysis methods, due the following Tuesday, June 10th. Email to [rkuster@utk.edu](mailto:rkuster@utk.edu).
 
